@@ -1,5 +1,13 @@
 ## Hi.
 
+my name is Sebastian and i am 18 years old.
+
+I have been coding for 6 years, and i rarely use AI.
+
+I learned to code before AI was a thing
+
+I code in Visual Basic, C#, Lua and rarely java.
+
 <!--
 **sebastian2007bro/sebastian2007bro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
